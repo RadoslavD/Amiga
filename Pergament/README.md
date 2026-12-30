@@ -8,9 +8,9 @@ That’s how the Croatian story on this disk begins, translated into English. A 
 
 Pergament for Amiga is a native 68k port of [Pergament](https://pergament.info/), the distraction-free writer for Windows and Android. You get the clack of the keys, a bell at the right margin and a place to keep your notes. Unlike the typewriter in the story, this one waits for you to start typing.
 
-![Pergament in green on black, showing the opening of Posljednji signal and the page overview](images/green.png)
+![Pergament on THEA1200 with Croatian and English text, Arabic letters and a minimap on a blue page](images/20261230_223713.jpg)
 
-*Preview of the built-in font and green theme. Press F3 to try amber, yellow on blue or the regular page.*
+*Writing on THEA1200. Press **F3** to cycle between this blue theme, [green on black](images/green.png), amber and the regular page.*
 
 ## Give it five minutes
 
@@ -34,6 +34,10 @@ Pergament for Amiga is a native 68k port of [Pergament](https://pergament.info/)
 | Choose a TrueType font or restore the built-in font | **Ctrl+T** or **Ctrl+Shift+T** |
 | Check resolution and smoothing, or toggle smoothing | **Ctrl+D** or **Ctrl+Shift+D** |
 | See the shortcut guide | **Shift+F1** |
+
+![Pergament 0.5.1 on THEA1200 showing the F1 to F10 commands and keyboard shortcuts](images/20261230_223853.jpg)
+
+*Press **Shift+F1** for this guide. The screenshot shows 0.5.1 before the BETA label was added.*
 
 The main 880 KiB disk includes Pergament Sans and TTEngine. The ZIP adds three optional font disks and the same nine fonts as loose files. Try **Courier Prime** for a typewritten page, **Spectral** for a longer chapter or **Atkinson Hyperlegible** for distinct letter shapes. Keep the selected font available while you write.
 
