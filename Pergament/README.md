@@ -4,7 +4,7 @@
 
 That’s how the Croatian story on this disk begins, translated into English. A few lines later, the narrator’s late father wants to know why someone has left a light on the Moon. Open `Signal-ch1.md` and press **F6** for the ending.
 
-**[Download the 0.5.1 BETA application disk](https://github.com/RadoslavD/Amiga/raw/refs/heads/main/Pergament/downloads/Pergament-Amiga-0.5.1-BETA.adf)** · [Keyboard layouts and characters](KEYBOARDS.md)
+**[Download the complete 0.5.1 BETA](https://github.com/RadoslavD/Amiga/raw/refs/heads/main/Pergament/downloads/Pergament-Amiga-0.5.1-BETA-bundle.zip)** · [Just the application floppy](https://github.com/RadoslavD/Amiga/raw/refs/heads/main/Pergament/downloads/Pergament-Amiga-0.5.1-BETA.adf) · [Keyboard layouts and characters](KEYBOARDS.md)
 
 Pergament for Amiga is a native 68k port of [Pergament](https://pergament.info/), the distraction-free writer for Windows and Android. You get the clack of the keys, a bell at the right margin and a place to keep your notes. Unlike the typewriter in the story, this one waits for you to start typing.
 
@@ -15,7 +15,7 @@ Pergament for Amiga is a native 68k port of [Pergament](https://pergament.info/)
 ## Give it five minutes
 
 1. **Set the memory first.** This beta needs extra RAM on THEA1200. The tested setting is **10 MB total** (2 MB Chip RAM and 8 MB Fast RAM). The minimum is still unknown. Exit Workbench, then choose **Options → Device options → Workbench settings → Memory** from the carousel.
-2. **Start Workbench.** Open **Work → System Manager → Media**, mount the application ADF as a data disk, and double-click **Pergament**. On a PC emulator, mount the ADF from Workbench. You can also copy all the disk’s files together into a drawer on your Work drive.
+2. **Start Workbench.** Open **Work → System Manager → Media**, mount the application ADF as a data disk, and double-click **Pergament**. On a PC emulator, mount the ADF from Workbench or copy the complete `Pergament` drawer from the ZIP to your Work drive.
 3. **Choose your keyboard.** The default adds Croatian letters to the Workbench layout. Press **Ctrl+K**, then **3** for US English, **4** for German or **5** for Romanian. Use the arrow keys to browse all five pages. Press **Enter** for this session or **S** to remember your choice on a writable copy.
 4. **Read the story.** Press **Ctrl+O** and open `Signal-ch1.md`. **F6** takes you to the next chapter and **F5** brings you back. Open `Keyboards.md` on the disk to see the multilingual sample.
 5. **Write your own first line.** Start a new document with **Ctrl+N** and save it on a writable drive with **Ctrl+S**. Try `Moon-ch1.md` and `Moon-ch2.md` for a pair of linked chapters.
@@ -35,7 +35,7 @@ Pergament for Amiga is a native 68k port of [Pergament](https://pergament.info/)
 | Check resolution and smoothing, or toggle smoothing | **Ctrl+D** or **Ctrl+Shift+D** |
 | See the shortcut guide | **Shift+F1** |
 
-The main 880 KiB disk includes Pergament Sans and TTEngine. Use **Ctrl+T** to try your own TrueType fonts. Keep the selected font available while you write.
+The main 880 KiB disk includes Pergament Sans and TTEngine. The ZIP adds three optional font disks and the same nine fonts as loose files. Try **Courier Prime** for a typewritten page, **Spectral** for a longer chapter or **Atkinson Hyperlegible** for distinct letter shapes. Keep the selected font available while you write.
 
 ## Languages and characters
 
@@ -62,7 +62,7 @@ This beta has no range selection, clipboard or export filters. Arabic uses conte
 > [!IMPORTANT]
 > **BETA 0.5.1.** File exchange with the Windows and Android editions of Pergament has **not been tested**. We expect ordinary UTF-8 Markdown and plain text to transfer smoothly because the editions use the same basic file formats. Try a copy first and keep a separate backup. The active document can autosave. For the Amiga, use short ASCII filenames ending in `.md` or `.txt` and consistent line endings.
 
-[Read the full Amiga guide](docs/ReadMe.txt) for keyboard shortcuts, backup recovery, file limits and credits. This repository distributes the Amiga binaries and documentation. The disk includes the third-party font and library licences.
+[Read the full Amiga guide](docs/ReadMe.txt) for keyboard shortcuts, backup recovery, file limits and credits. This repository distributes the Amiga binaries and documentation. The ZIP includes the third-party font and library licences. The [SHA-256 checksums](downloads/SHA256SUMS.txt) cover this GitHub bundle and the standalone ADF. The bundle uses different ZIP compression from the original beta archive.
 
 ## Where will you write next?
 
